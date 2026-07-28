@@ -584,3 +584,13 @@ a:active {
         height: auto !important;
     }
 }
+
+.artist-sns a {
+  color: #c85546;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.artist-sns a:hover {
+  color: #ff7f27;
+}
